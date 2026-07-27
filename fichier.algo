@@ -1,0 +1,35 @@
+Algorithm Sentence_Analysis
+
+Variables:
+    c : character
+    length, words, vowels : integer
+
+Begin
+    length := 0
+    words := 0
+    vowels := 0
+
+    Read(c)
+
+    While (c <> '.') Do
+        length := length + 1
+
+        If (c = ' ') Then
+            words := words + 1
+        End_If
+
+        If (c = 'a' OR c = 'e' OR c = 'i' OR c = 'o' OR c = 'u'
+            OR c = 'A' OR c = 'E' OR c = 'I' OR c = 'O' OR c = 'U') Then
+            vowels := vowels + 1
+        End_If
+
+        Read(c)
+    End_While
+
+    words := words + 1
+
+    Write("Length = ", length)
+    Write("Number of words = ", words)
+    Write("Number of vowels = ", vowels)
+
+End
